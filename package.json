@@ -1,0 +1,23 @@
+{
+  "name": "holiday-entitlement-tests",
+  "version": "1.0.0",
+  "description": "Automated UI test suite for the GOV.UK 'Calculate your holiday entitlement' service, built with Cypress and Cucumber BDD.",
+  "private": true,
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:open": "cypress open",
+    "test:chrome": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.3",
+    "cypress": "^16.5.0",
+    "esbuild": "^0.28.2"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": [
+      "cypress/e2e/**/*.steps.js"
+    ]
+  }
+}
